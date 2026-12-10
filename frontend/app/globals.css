@@ -74,9 +74,9 @@
   --cyan: var(--ai);
   --highlight-edge: var(--edge-light);
 
-  /* Type families — populated by next/font in app/layout.tsx */
-  --font-sans: var(--font-inter), "Segoe UI", system-ui, -apple-system, sans-serif;
-  --font-mono-stack: var(--font-mono), ui-monospace, "SFMono-Regular", Menlo, monospace;
+  /* Type families — self-hosted by imports in app/layout.tsx */
+  --font-sans: "Inter Variable", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-mono-stack: "JetBrains Mono Variable", ui-monospace, "SFMono-Regular", Menlo, monospace;
 }
 
 /* Tailwind theme bridge so utility classes resolve to the same tokens */

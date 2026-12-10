@@ -174,6 +174,24 @@ browser, no server or dependencies required.
 | [`docs/SDG-STAKEHOLDERS-REQUIREMENTS.md`](docs/SDG-STAKEHOLDERS-REQUIREMENTS.md) | Milestone-1 — SDG alignment, stakeholders, requirements |
 | [`HANDOFF.md`](HANDOFF.md) | Project state and continuation notes |
 
+## Local verification
+
+```bash
+# Backend (temporary SQLite for tests; no provider credentials needed)
+cd backend
+python -m pip install -r requirements.txt
+python -m pytest -q
+
+# Frontend (from the repository root)
+cd frontend
+npm ci
+npm run build
+```
+
+Production builds bundle the existing Inter and JetBrains Mono families from the
+lockfile; Next.js does not contact Google Fonts at build time. The separate
+Windows launchers remain unchanged.
+
 ## Quality gates
 
 `.loop/judge.py` is a deterministic acceptance gate. It exists to stop an
